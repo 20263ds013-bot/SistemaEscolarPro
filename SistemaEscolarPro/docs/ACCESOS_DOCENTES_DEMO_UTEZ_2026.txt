@@ -1,0 +1,32 @@
+SISTEMA ESCOLAR PRO 3.5.0
+CUENTAS LOCALES DE DEMOSTRACIÓN BASADAS EN EL HORARIO ADJUNTO
+
+IMPORTANTE: No son cuentas institucionales de UTEZ ni contraseñas reales de los docentes.
+Los nombres y asignaturas se transcribieron de la imagen de horario aportada por el usuario.
+Las contraseñas se crearon para pruebas dentro de este programa local. Cambiarlas antes de usar datos reales.
+
+CARRERA: TSU en Desarrollo de Software Multiplataforma
+DIVISIÓN: DATID
+GRUPO: 1°A-DS
+TURNO: Matutino
+PERIODO: Septiembre-Diciembre 2026
+
+PERFIL | USUARIO | CONTRASEÑA TEMPORAL | DOCENTE | ASIGNATURA(S)
+DOCENTE | docente1 | 123 | Claudia Mónica García Ramos | Tutoría; Fundamentos matemáticos
+DOCENTE | docente2 | 123 | Jonathan Emmanuel Zárate Ramos | Física
+DOCENTE | docente3 | 123 | Mauro Bahena Castro | Fundamentos de programación
+DOCENTE | docente4 | 123 | José Luis González Lara | Fundamentos de redes
+DOCENTE | docente5 | 123 | Juan Bernardo Clara Aragón | Comunicación y habilidades digitales
+DOCENTE | docente6 | 123 | Ruby Lizet Ríos Díaz | Desarrollo humano y valores
+DOCENTE | docente7 | 123 | Julio César Jiménez Ocampo | Inglés I
+
+CUENTAS GENERALES:
+TUTOR | tutor1 | Tutor123! | Administrador del sistema
+ALUMNO | alumno1 | Alumno123! | Alumno (requiere vinculación a matrícula)
+
+DIRECTORA DE DIVISIÓN ACADÉMICA (figura en el horario, no se creó una cuenta docente): Dra. Martha Fabiola Wences Díaz.
+
+PERMISOS DE LA VERSION 3.5.0:
+- Tutor: administracion general de estudiantes, materias, calificaciones, directorio docente y horario.
+- Docente: solo sus asignaturas y su horario; captura y edita calificaciones de esas materias para el grupo 1°A-DS.
+- Alumno: consulta unicamente su matricula y sus resultados.

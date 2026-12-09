@@ -1,0 +1,17 @@
+SISTEMA ESCOLAR PRO 3.5.0
+
+UBUNTU / LINUX
+1. Extrae el ZIP.
+2. Abre una terminal dentro de SistemaEscolarPro_3_0.
+3. chmod +x INICIAR_LINUX.sh
+4. ./INICIAR_LINUX.sh
+
+WINDOWS: doble clic en INICIAR_WINDOWS.bat
+macOS: doble clic en INICIAR_MAC.command
+
+CUENTAS LOCALES DE DEMOSTRACION
+Tutor: tutor1 / Tutor123!
+Docentes: docente1 a docente7 / 123
+Alumno: alumno1 / Alumno123! (requiere vincular matrícula)
+
+Los datos se guardan en ~/.local/share/SistemaEscolarPro. No borres esa carpeta para conservar los registros.

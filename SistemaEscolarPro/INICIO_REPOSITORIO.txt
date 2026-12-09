@@ -1,0 +1,12 @@
+SISTEMA ESCOLAR PRO 3.5.0 — REPOSITORIO JAVA
+
+El proyecto editable está en src/main/java/.
+Para compilar en Linux/macOS: ./BUILD_UNIX.sh
+Para ejecutar en Linux: ./INICIAR_LINUX.sh
+Para compilar en Windows: BUILD_WINDOWS.bat
+Para ejecutar en Windows: INICIAR_WINDOWS.bat
+
+Primero lee README.md, docs/ESTADO_DE_ENTREGA.md y docs/SUBIR_A_GITHUB.md.
+La aplicación incluye perfiles Tutor, Docente y Alumno.
+El módulo Android es una base inicial y todavía debe compilarse y probarse.
+No subas datos reales de estudiantes, contraseñas personales ni tokens.

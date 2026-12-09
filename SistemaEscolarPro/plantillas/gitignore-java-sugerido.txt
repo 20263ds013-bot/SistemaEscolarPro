@@ -1,0 +1,39 @@
+# Archivos compilados / temporales
+*.class
+*.log
+
+# Carpetas de compilación comunes
+/build/
+/out/
+/target/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Datos locales: adaptar a la estructura real antes de activar estas reglas
+/datos-locales/
+/data-local/
+/alumnos.csv
+/usuarios.csv
+
+# Android / Gradle
+.gradle/
+**/build/
+*.apk
+*.aab
+
+# Secretos locales
+.env
+.env.*
+
+# IMPORTANTE:
+# No se ignoran todos los CSV porque el proyecto podría necesitar CSV de recursos
+# o datos de demostración incluidos deliberadamente. Revisar cada archivo.
+# No añadir reglas para ignorar dist/*.jar hasta confirmar si algún lanzador
+# necesita esos JAR para funcionar en la distribución actual.
